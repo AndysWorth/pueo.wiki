@@ -1,6 +1,6 @@
 Welcome to the Pueo wiki!
 
-This is Andy.  If you noticed this repo and decided to give it a try, you probably found out quickly that it isn't quite ready.  Sorry about that!  I'm currently developing it as a solo project.  Once it isn't so frustrating to use, I'll change to a team project because there is so much to do and you can help!
+This is Andy.  If you noticed this repo and decided to give it a try, you probably found out quickly that it isn't quite ready.  Sorry about that 😞   I'm currently developing it as a solo project.  Once it isn't so frustrating to use, I'll change to a team project because there is so much to do and you can help!
 
 I started working on Pueo in the middle of July, 2026.  I have been using Home Assistant for years and my set-up has always been a mess.  That's because keeping everything working and nice takes work.  So I figured why not use a Large Language Model (LLM) as a "brain" to keep tabs on Home Assistant so it will always be up to date and working without errors.
 
